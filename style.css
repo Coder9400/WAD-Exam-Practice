@@ -1,0 +1,52 @@
+/*Q21_pg11*/
+/* a:visited {
+    color: green;
+}
+
+p {
+    background-color: yellow;
+}
+
+body {
+    background-image: url("https://www.treevalleyacademy.com/wp-content/uploads/2026-One-Page-Calendar.png");
+    background-position: contain;
+} */
+
+
+
+/* Q22_pg11 */
+/* a:visited {
+    color: red;
+}
+
+a {
+    color: blue;
+} */
+
+
+/* Q23_pg11 */
+/* a:hover{
+    background-color: yellow;
+}
+a:active{
+    color:red;
+}
+body{
+    background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYr6DmXjMUQIemlilTW1MI3zxEFI_LlJiBFf2WWDt4KA&s=10");
+} */
+
+
+
+
+/* Q25_pg11 */
+table,
+td,
+th {
+    border-collapse: collapse;
+    border: 2px solid black;
+}
+
+th,
+td {
+    border: 2px solid black;
+}
