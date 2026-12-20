@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Performing the Client Server flow using the fetch</h1>
+    <script>
+        fetch("https://jsonplaceholder.typicode/comments/postID=1")
+            .then((response) => {
+                return response.json();
+            })
+            .then((response) => {
+                console.log(`Entire JSON Response : ${response}`);
+            })
+            .catch((error) => {
+                console.log(`Error : ${error}`);
+            })
+    </script>
+</body>
+
+</html>
