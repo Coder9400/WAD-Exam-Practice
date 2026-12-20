@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <p>Github User Octocat Info</p>
+    <script>
+        fetch("https://api.github.com/users/octocat")
+            .then((response) => {
+                return response.json();
+            })
+            .then((data) => {
+                console.log(`Username : ${data.login}`);
+                console.log(`Avatar URL : ${data.avatar_url}`);
+                console.log(`Followers : ${data.followers}`);
+                console.log(`data : ${data}`);
+            })
+            .catch((error) => {
+                console.log("Error : ", error);
+            })
+
+    </script>
+</body>
+
+</html>
